@@ -133,7 +133,7 @@ npm run compile
 
 ```bash
 npm run package
-code --install-extension opencart-old-versions-navigation-0.6.0.vsix
+code --install-extension opencart-old-versions-navigation-0.6.1.vsix
 ```
 
 ---
@@ -203,4 +203,4 @@ Publicare Git: **[GIT_SETUP.md](GIT_SETUP.md)** · Contribuții: **[CONTRIBUTING
 
 ---
 
-**Versiune:** 0.6.0 · **ID extensie:** `opencart-old-nav.opencart-old-versions-navigation`
+**Versiune:** 0.6.1 · **ID extensie:** `opencart-old-nav.opencart-old-versions-navigation`

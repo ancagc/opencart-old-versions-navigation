@@ -33,7 +33,7 @@ git status
 Verifică că **nu** apar: `node_modules/`, `out/`, `release/`, `*.vsix`.
 
 ```powershell
-git commit -m "Initial commit: OpenCart Old Versions Navigation v0.6.0"
+git commit -m "Initial commit: OpenCart Old Versions Navigation v0.6.1"
 
 git remote add origin https://github.com/YOUR_USERNAME/opencart-old-versions-navigation.git
 git push -u origin main
@@ -42,8 +42,8 @@ git push -u origin main
 ## 5. (Opțional) Release cu VSIX pentru colegi
 
 ```powershell
-git tag v0.6.0
-git push origin v0.6.0
+git tag v0.6.1
+git push origin v0.6.1
 ```
 
 GitHub Actions publică automat `.vsix` pe **Releases**.

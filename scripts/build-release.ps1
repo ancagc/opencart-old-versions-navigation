@@ -18,7 +18,7 @@ npm run compile
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host 'Generare pachet VSIX...' -ForegroundColor Cyan
-npx --yes @vscode/vsce package
+npx --yes @vscode/vsce@3.9.2 package
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 $builtVsix = Get-ChildItem -LiteralPath $repoRoot -Filter 'opencart-old-versions-navigation-*.vsix' -File |

@@ -16,12 +16,13 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: npm
 
       - run: npm ci
+      - run: npm audit --audit-level=moderate
       - run: npm run compile
-      - run: npx @vscode/vsce package --allow-missing-repository
+      - run: npx @vscode/vsce@3.9.2 package
 
       - name: Upload VSIX to GitHub Release
         uses: softprops/action-gh-release@v2

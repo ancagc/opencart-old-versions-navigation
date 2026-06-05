@@ -2,7 +2,7 @@
   "name": "opencart-old-versions-navigation",
   "displayName": "OpenCart Old Versions Navigation",
   "description": "Go to Definition for legacy OpenCart PHP projects: models, controllers, libraries, and language files.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "publisher": "opencart-old-nav",
   "license": "MIT",
   "repository": {
@@ -22,7 +22,8 @@
     "go-to-definition"
   ],
   "engines": {
-    "vscode": "^1.85.0"
+    "vscode": "^1.96.0",
+    "node": ">=20"
   },
   "categories": [
     "Other"
@@ -65,13 +66,13 @@
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
-    "package": "vsce package",
-    "release": "npm run compile && vsce package"
+    "package": "npx @vscode/vsce@3.9.2 package",
+    "release": "npm run compile && npx @vscode/vsce@3.9.2 package",
+    "audit:check": "npm audit --audit-level=moderate"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
-    "@types/vscode": "^1.85.0",
-    "typescript": "^5.3.3",
-    "@vscode/vsce": "^2.22.0"
+    "@types/node": "^22.19.0",
+    "@types/vscode": "^1.96.0",
+    "typescript": "^5.9.3"
   }
 }
