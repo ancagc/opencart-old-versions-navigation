@@ -1,0 +1,77 @@
+{
+  "name": "opencart-old-versions-navigation",
+  "displayName": "OpenCart Old Versions Navigation",
+  "description": "Go to Definition for legacy OpenCart PHP projects: models, controllers, libraries, and language files.",
+  "version": "0.6.0",
+  "publisher": "opencart-old-nav",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/opencart-old-versions-navigation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/opencart-old-versions-navigation/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/opencart-old-versions-navigation#readme",
+  "keywords": [
+    "vscode",
+    "opencart",
+    "opencart2",
+    "php",
+    "legacy",
+    "go-to-definition"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:php"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "OpenCart Old Versions Navigation",
+      "properties": {
+        "opencartOldVersionsNav.preferApplication": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "admin",
+            "catalog"
+          ],
+          "default": "auto",
+          "description": "Which application folder to prefer when resolving paths (auto uses source file path)."
+        },
+        "opencartOldVersionsNav.projectRoots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Extra workspace-relative paths to search for OpenCart project roots (must contain system/engine/loader.php)."
+        },
+        "opencartOldVersionsNav.preferLanguage": {
+          "type": "string",
+          "default": "english",
+          "description": "Locale folder under language/ (e.g. english, romana). Use \"all\" to show every matching locale file."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "release": "npm run compile && vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3",
+    "@vscode/vsce": "^2.22.0"
+  }
+}

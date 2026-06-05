@@ -1,0 +1,15 @@
+node_modules/
+out/
+*.vsix
+release/
+.vscode-test/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+.idea/
